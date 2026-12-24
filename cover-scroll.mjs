@@ -76,7 +76,7 @@ function installFilm(sequence) {
     const next = reduced.matches || connection?.saveData ? ''
       : touch.matches ? 'frames'
       : tall.matches && !videoFailed && CSS.supports('position','sticky') &&
-        CSS.supports('height','100svh') && video.canPlayType('video/mp4; codecs="avc1.4d401f"') ? 'video' : '';
+        CSS.supports('height','100svh') && video.canPlayType('video/mp4; codecs="avc1.4d401f"') ? 'video' : tall.matches ? 'frames' : '';
     if (next !== mode) {
       mode = next;
       if (mode !== 'video') {
