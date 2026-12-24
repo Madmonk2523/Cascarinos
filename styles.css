@@ -146,3 +146,55 @@ html:has(.home-page){scroll-padding-bottom:var(--mobile-dock)}
   .cover-frames{object-position:50% 56%}
 }
 @media(prefers-reduced-motion:reduce){.cover-film,.cover-frames{display:none}}
+
+:root{--paper:#f5ecdf;--panel:#fff9ed;--ink:#292118;--muted:#685b4c;--wine:#822c28;--green:#27382b;--rule:#cbbca7}
+.site-header{border-top:4px solid var(--wine)}
+.header-inner{min-height:86px}
+.header-inner nav a{letter-spacing:.02em}
+.logo{width:116px}
+.cover{background:#351b15;min-height:clamp(510px,68svh,710px)}
+.cover .kicker{letter-spacing:.15em}
+.cover-copy{max-width:40rem}
+.cover h1{font-size:clamp(4.75rem,9vw,9.7rem);text-shadow:0 3px 22px #32120b33}
+.cover-deck{max-width:35ch}
+.cover-note{color:#f1d3b4;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-top:1.75rem}
+.btn{font-size:.94rem;border-radius:3px}
+.address-strip{border-bottom:2px solid var(--wine)}
+.address-inner p{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.menu-chapter{padding-block:clamp(3.6rem,8vw,7rem)}
+.menu-lines a{padding:1.12rem .45rem 1.12rem 0;transition:background-color .17s,padding .17s}
+.menu-lines a:hover,.menu-lines a:focus-visible{background:#eadcca;padding-left:.65rem}
+.menu-lines h3{font-size:clamp(2.1rem,3.7vw,3.7rem)}
+.signature{background:#e6d6bc;border-block:1px solid #c5ad8e}
+.signature-inner{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);padding-block:clamp(3rem,6.5vw,6rem)}
+.signature-label>span,.visit-label{font-weight:730;color:var(--wine);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.signature-label h2{margin-top:1.35rem;font-size:clamp(3.3rem,6vw,6.5rem)}
+.signature-label em{color:var(--wine)}
+.signature-picks article{border-top:1px solid #bba98a;padding:1rem 0}
+.signature-picks h3{font-size:clamp(1.8rem,3.1vw,2.9rem)}
+.signature-picks p{font-size:.93rem;color:var(--muted);margin:.35rem 0 0}
+.signature-picks .btn{margin-top:.8rem}
+.catering-inner{padding-block:clamp(3rem,6vw,6rem)}
+.catering-card{background:#ffffff06;border:1px solid #9fa897;padding:clamp(1.5rem,4vw,3rem)}
+.visit-mark{background:#f4e8d6;outline-color:var(--wine);border-color:var(--wine);min-height:275px}
+.visit-mark span:first-child{font:730 .72rem/1.3 var(--sans);letter-spacing:.14em}
+.visit-number{font:600 clamp(4.2rem,8vw,7rem)/.86 var(--serif);letter-spacing:-.07em}
+.visit-mark span:nth-child(3){font-size:.8rem;font-weight:730;text-transform:uppercase;letter-spacing:.18em}
+.visit-mark a{font-size:.83rem;font-weight:650}
+.site-footer{border-top:3px solid var(--wine)}
+@media(min-width:761px) and (min-height:540px) and (prefers-reduced-motion:no-preference){
+.has-cover-motion .cover{min-height:calc(100svh - 24px)}
+.has-cover-motion::after{height:clamp(300px,72svh,760px)}
+}
+@media(max-width:760px){
+.header-inner{min-height:70px}
+.header-inner nav a{letter-spacing:0}
+.cover{min-height:0}
+.cover h1{font-size:clamp(3.6rem,12vw,6rem);line-height:.92}
+.cover-note{margin-top:.9rem;font-size:.69rem}
+.signature-inner{grid-template-columns:minmax(0,1fr);gap:1.5rem}
+.signature-label h2{line-height:.92}
+.visit-mark{min-height:200px}
+.menu-chapter,.visit{padding-block:3.5rem}
+}
+@media(max-width:370px){.cover h1{font-size:clamp(2.8rem,16vw,3.5rem)}.cover .kicker{font-size:.68rem}}

@@ -102,3 +102,18 @@ button, input { font: inherit; }
   .menu-end { display: block; padding: .45rem 0 0; break-inside: avoid; }
   a { text-decoration: none; }
 }
+
+:root{--menu-cream:#f5ecdf;--menu-paper:#fff9ed;--menu-red:#822c28;--menu-green:#27382b;--menu-border:#cbbca7}
+.menu-header{border-top:4px solid var(--menu-red)}
+.menu-intro h1{max-width:9ch}
+.menu-controls{padding-block:1rem;background:#f8f0e4}
+.menu-category{border-top:3px solid var(--menu-red);background:var(--menu-paper);padding:1.05rem 1.25rem}
+.menu-category h2{font-size:clamp(2.3rem,5vw,3.6rem)}
+.menu-dishes li{font-size:1.01rem;color:var(--menu-ink)}
+.menu-dishes li:nth-child(2n){background:#f6eee3}
+.menu-dishes li{padding:.65rem .45rem}
+.menu-categories{gap:2rem clamp(1.3rem,4vw,4rem)}
+.menu-end{background:#e6d6bc;padding:1.5rem;margin-bottom:2rem;border:1px solid #c2ae8f}
+.menu-footer{border-top:3px solid var(--menu-red)}
+@media(max-width:42rem){.menu-intro h1{font-size:clamp(3.2rem,13vw,5.4rem)}.menu-category{padding:1rem}.menu-end{padding:1.1rem}}
+@media print{.menu-category,.menu-dishes li:nth-child(2n),.menu-end{background:white}.menu-category{padding:.6rem 0;border-top:2px solid black}.menu-end{border:0}.menu-intro h1{max-width:none}}
